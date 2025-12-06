@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "15967426762",
+    "project_id": "parkingapp-35f1d",
+    "storage_bucket": "parkingapp-35f1d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:15967426762:android:cd6cb8c377cfd6e1303c33",
+        "android_client_info": {
+          "package_name": "com.anand.techcadd_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBImtoxhlxS15MR-WCMD9N44ysfxXbxA0Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

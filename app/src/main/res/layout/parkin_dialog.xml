@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:id="@+id/ll2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/dp_24"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_16"
+                app:boxCornerRadiusBottomEnd="@dimen/dp_12"
+                app:boxCornerRadiusBottomStart="@dimen/dp_12"
+                app:boxCornerRadiusTopEnd="@dimen/dp_12"
+                app:boxCornerRadiusTopStart="@dimen/dp_12">
+
+                <EditText
+                    android:id="@+id/etVehNum"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="Enter Vehicle Number"
+                    android:inputType="textPersonName"
+                    android:padding="@dimen/dp_12"
+                    android:textColor="@color/black" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Email Input -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_12"
+                app:boxCornerRadiusBottomEnd="@dimen/dp_12"
+                app:boxCornerRadiusBottomStart="@dimen/dp_12"
+                app:boxCornerRadiusTopEnd="@dimen/dp_12"
+                app:boxCornerRadiusTopStart="@dimen/dp_12"
+                app:boxStrokeColor="@color/black">
+
+                <EditText
+                    android:id="@+id/etOwnerName"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="Enter Owner Name"
+                    android:padding="@dimen/dp_12"
+                    android:textColor="@color/black" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Password Input -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_12"
+                app:boxCornerRadiusBottomEnd="@dimen/dp_12"
+                app:boxCornerRadiusBottomStart="@dimen/dp_12"
+                app:boxCornerRadiusTopEnd="@dimen/dp_12"
+                app:boxCornerRadiusTopStart="@dimen/dp_12"
+                app:boxStrokeColor="@color/black">
+
+                <TextView
+                    android:id="@+id/parkinTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:padding="@dimen/dp_12"
+                    android:textColor="@color/black" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Sign Up Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnParkin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dp_16"
+                android:background="@color/black"
+                android:fontFamily="sans-serif-condensed"
+                android:text="Park In "
+                android:textAllCaps="false"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                app:backgroundTint="@color/black"
+                app:cornerRadius="@dimen/dp_16" />
+        </LinearLayout>
+
+
+    </com.google.android.material.card.MaterialCardView>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
